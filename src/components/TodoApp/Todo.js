@@ -6,13 +6,14 @@ import { useState } from 'react'
 
 
 const Todo = () => {
-    const[task,settask]=useState([ ]);
+    const[task,settask]=useState([]);
 
 const addTask=(title)=>{
     const newTask=[...task,{title}]
     settask(newTask);
 }
 const removeTask=(index)=>{
+    
     const newTask=[...task];
     newTask.splice(index,1)
     settask(newTask)
